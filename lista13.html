@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Cadastro</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .form-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 350px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2d3436;
+            margin-top: 0;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #636e72;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #dfe6e9;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #0984e3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0873c4;
+        }
+
+        .lista-usuarios {
+            width: 400px;
+        }
+
+        .usuario-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            border-left: 5px solid #0984e3;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .usuario-item p {
+            margin: 5px 0;
+            color: #2d3436;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-card">
+        <h2>Novo Cadastro</h2>
+        <div class="input-group">
+            <label>Nome:</label>
+            <input type="text" id="nome" placeholder="Nome completo">
+        </div>
+        <div class="input-group">
+            <label>Idade:</label>
+            <input type="number" id="idade" placeholder="Ex: 25">
+        </div>
+        <div class="input-group">
+            <label>E-mail:</label>
+            <input type="email" id="email" placeholder="exemplo@email.com">
+        </div>
+        <button onclick="cadastrarUsuario()">Cadastrar</button>
+    </div>
+
+    <div class="lista-usuarios" id="lista">
+    </div>
+
+    <script src="./lista13.js"></script>
+</body>
+
+</html>
